@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Abdallah Ahmed – Portfolio" />
+  <title>Abdullah Ahmed | Portfolio</title>
+
+  <!-- Google Fonts: Distinctive pairing -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <header id="navbar">
+    <nav class="nav-container" aria-label="Main Navigation">
+      <!-- Logo / Brand -->
+      <a href="#hero" class="nav-logo" data-en="AA." data-ar="AA.">AA.</a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links" role="list">
+        <li><a href="#about"        data-en="About"        data-ar="عني">About</a></li>
+        <li><a href="#skills"       data-en="Skills"       data-ar="المهارات">Skills</a></li>
+        <li><a href="#experience"   data-en="Experience"   data-ar="الخبرة">Experience</a></li>
+        <li><a href="#services"     data-en="Services"     data-ar="الخدمات">Services</a></li>
+        <li><a href="#projects"     data-en="Projects"     data-ar="المشاريع">Projects</a></li>
+        <li><a href="#contact"      data-en="Contact"      data-ar="تواصل">Contact</a></li>
+      </ul>
+
+      <!-- Controls: Dark Mode + Language + Hamburger -->
+      <div class="nav-controls">
+        <!-- Dark / Light Toggle -->
+        <button id="theme-toggle" aria-label="Toggle dark/light mode" title="Toggle Theme">
+          <i class="fas fa-moon" id="theme-icon"></i>
+        </button>
+
+        <!-- Language Switcher -->
+        <button id="lang-toggle" aria-label="Switch language" title="Switch Language">
+          <span id="lang-label">AR</span>
+        </button>
+
+        <!-- Mobile Hamburger -->
+        <button id="hamburger" aria-label="Open mobile menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#about"      data-en="About"      data-ar="عني">About</a></li>
+        <li><a href="#skills"     data-en="Skills"     data-ar="المهارات">Skills</a></li>
+        <li><a href="#experience" data-en="Experience" data-ar="الخبرة">Experience</a></li>
+        <li><a href="#services"   data-en="Services"   data-ar="الخدمات">Services</a></li>
+        <li><a href="#projects"   data-en="Projects"   data-ar="المشاريع">Projects</a></li>
+        <li><a href="#contact"    data-en="Contact"    data-ar="تواصل">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         HERO SECTION
+    ============================================================ -->
+    <section id="hero" aria-label="Hero Introduction">
+      <!-- Decorative background blobs -->
+      <div class="hero-blob blob-1" aria-hidden="true"></div>
+      <div class="hero-blob blob-2" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <!-- Text Side -->
+        <div class="hero-text reveal">
+          <p class="hero-greeting" data-en="Hello, I'm" data-ar="مرحباً، أنا">Hello, I'm</p>
+          <h1 class="hero-name" data-en="Abdullah Ahmed" data-ar="عبدالله احمد">Abdullah Ahmed</h1>
+          <h2 class="hero-title" data-en="Frontend Developer" data-ar="مطور واجهة أمامية">Frontend Developer</h2>
+          <p class="hero-bio" data-en="I craft elegant digital experiences — combining clean code with thoughtful design to build products people love."
+                              data-ar="أصنع تجارب رقمية أنيقة — أجمع بين الكود النظيف والتصميم المدروس لبناء منتجات يحبها الناس.">
+            I craft elegant digital experiences — combining clean code with thoughtful design to build products people love.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" data-en="View Projects" data-ar="عرض المشاريع">View Projects</a>
+            <a href="#contact"  class="btn btn-outline" data-en="Hire Me"       data-ar="وظّفني">Hire Me</a>
+          </div>
+          <!-- Social quick-links -->
+          <div class="hero-socials">
+            <a href="https://github.com/Abdallah145" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/abdallah-ahmed-dev/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="abdallah918273655@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <!-- Headshot Side -->
+        <div class="hero-image reveal delay-2">
+          <div class="headshot-wrapper">
+            <!-- Replace src with your actual photo -->
+            <div class="headshot-placeholder" aria-label="Profile photo placeholder">
+              <img src="./assets/WhatsApp Image 2025-12-15 at 20.41.53_6905ce1b.jpg" alt="">
+            </div>
+            <!-- Decorative ring -->
+            <div class="headshot-ring" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <a href="#about" class="scroll-down" aria-label="Scroll to About section">
+        <span class="scroll-dot"></span>
+      </a>
+    </section>
+
+
+    <!-- ============================================================
+         ABOUT SECTION
+    ============================================================ -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="section-container">
+        <div class="section-label reveal" data-en="01 — About Me" data-ar="٠١ — عني">01 — About Me</div>
+        <h2 class="section-title reveal" id="about-heading"
+            data-en="Who I Am"
+            data-ar="من أنا">Who I Am</h2>
+
+        <div class="about-grid">
+          <!-- Photo Card -->
+          <div class="about-image reveal">
+            <div class="about-photo-placeholder" aria-label="About photo">
+              <img src="./assets/WhatsApp Image 2026-03-12 at 2.20.34 PM.jpeg" alt="">
+            </div>
+            <!-- Floating badge -->
+            <div class="about-badge reveal delay-2">
+              <span class="badge-number" data-en="2.5+" data-ar="+2,5">2.5+</span>
+              <span class="badge-text" data-en="Years Experience" data-ar="سنوات خبرة">Years Experience</span>
+            </div>
+          </div>
+
+          <!-- Bio Text -->
+          <div class="about-text reveal delay-1">
+            <p data-en="Hi, I’m Abdullah Ahmed, a passionate Junior Frontend Developer with 2.5 years of experience building modern web interfaces. I specialize in transforming Figma and UI/UX designs into responsive, pixel-perfect websites using modern technologies."
+               data-ar="مرحباً، أنا عبدالله أحمد، مطور واجهات أمامية مبتدئ شغوف، لديّ خبرة سنتين ونصف في بناء واجهات ويب حديثة. أتخصص في تحويل تصاميم Figma و UI/UX إلى مواقع ويب متجاوبة وعالية الدقة باستخدام أحدث التقنيات.">
+              Hi! I'm <strong>Abdullah Ahmed</strong>, a passionate <strong>Junior Frontend Developer</strong> with 2.5 years of experience building modern web interfaces.I specialize in transforming Figma and UI/UX designs into responsive, pixel-perfect websites using modern technologies.
+            </p>
+            <p data-en="I enjoy creating clean, scalable code and building user-friendly interfaces that provide great user experiences. I have worked on multiple frontend projects and continuously improve my skills in React, TypeScript, and modern web development tools."
+               data-ar="أستمتع بكتابة أكواد برمجية نظيفة وقابلة للتطوير، وبناء واجهات مستخدم سهلة الاستخدام توفر تجربة مستخدم مميزة. لقد عملت على العديد من مشاريع تطوير الواجهات الأمامية، وأحرص باستمرار على تطوير مهاراتي في React وTypeScript وأدوات تطوير الويب الحديثة.">
+              I enjoy creating clean, scalable code and building user-friendly interfaces that provide great user experiences. I have worked on multiple frontend projects and continuously improve my skills in React, TypeScript, and modern web development tools.
+            </p>
+
+            <!-- Key info pills -->
+            <ul class="about-pills">
+              <li><i class="fas fa-map-marker-alt"></i> <span data-en="Cairo, Eygpt" data-ar="القاهره, مصر">Cairo, Eygpt</span></li>
+              <li><i class="fas fa-envelope"></i> <span>abdallah9182736455@gmail.com</span></li>
+              <li><i class="fas fa-graduation-cap"></i> <span data-en="Bachelor of Computer Science, MTI University" data-ar="Bachelor of Computer Science, MTI University">Bachelor of Computer Science, MTI University</span></li>
+            </ul>
+
+            <a href="#contact" class="btn btn-primary" data-en="Let's Connect" data-ar="لنتواصل">Let's Connect</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         SKILLS SECTION
+    ============================================================ -->
+    <section id="skills" aria-labelledby="skills-heading">
+      <div class="section-container">
+        <div class="section-label reveal" data-en="02 — Skills" data-ar="٠٢ — المهارات">02 — Skills</div>
+        <h2 class="section-title reveal" id="skills-heading"
+            data-en="What I Work With"
+            data-ar="ما أعمل به">What I Work With</h2>
+
+        <!-- Skill Categories -->
+        <div class="skills-grid">
+
+          <!-- Category: Frontend -->
+          <div class="skill-category reveal">
+            <h3 data-en="Frontend" data-ar="الواجهة الأمامية">Frontend</h3>
+            <div class="skill-bars">
+              <div class="skill-bar-item">
+                <div class="skill-bar-header"><span>HTML5 / CSS3</span><span>95%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="95"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-header"><span>JavaScript (ES6+)</span><span>88%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="88"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-header"><span>React.js</span><span>82%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="82"></div></div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-header"><span>TypeScript</span><span>75%</span></div>
+                <div class="skill-track"><div class="skill-fill" data-width="75"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category: Tools -->
+          <div class="skill-category reveal delay-1">
+            <h3 data-en="Tools & Workflow" data-ar="الأدوات والسير">Tools & Workflow</h3>
+            <div class="skill-badges">
+              <span class="badge">Git / GitHub</span>
+              <span class="badge">VS Code</span>
+              <span class="badge">Figma</span>
+              <span class="badge">Webpack</span>
+              <span class="badge">Vite</span>
+              <span class="badge">npm / yarn</span>
+              <span class="badge">REST APIs</span>
+              <span class="badge">Responsive Design</span>
+            </div>
+          </div>
+
+          <!-- Category: Soft Skills -->
+          <div class="skill-category reveal delay-2">
+            <h3 data-en="Professional" data-ar="المهارات المهنية">Professional</h3>
+            <div class="skill-badges">
+              <span class="badge"><i class="fas fa-comments"></i> <span data-en="Communication" data-ar="التواصل">Communication</span></span>
+              <span class="badge"><i class="fas fa-users"></i> <span data-en="Teamwork" data-ar="العمل الجماعي">Teamwork</span></span>
+              <span class="badge"><i class="fas fa-lightbulb"></i> <span data-en="Problem Solving" data-ar="حل المشكلات">Problem Solving</span></span>
+              <span class="badge"><i class="fas fa-clock"></i> <span data-en="Time Management" data-ar="إدارة الوقت">Time Management</span></span>
+              <span class="badge"><i class="fas fa-book-open"></i> <span data-en="Fast Learner" data-ar="سريع التعلم">Fast Learner</span></span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         EDUCATION SECTION
+    ============================================================ -->
+    <section id="education" aria-labelledby="education-heading">
+      <div class="section-container">
+        <div class="section-label reveal" data-en="03 — Education" data-ar="٠٣ — التعليم">03 — Education</div>
+        <h2 class="section-title reveal" id="education-heading"
+            data-en="My Education"
+            data-ar="تعليمي">My Education</h2>
+
+        <div class="timeline">
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-date" data-en="2023 – Resent" data-ar="2023 - الان">2023 – Resent</span>
+              <h3 data-en="Bachelor of Science in Computer Science" data-ar="بكالوريوس علوم الحاسوب">Bachelor of Science in Computer Science</h3>
+              <p class="timeline-org" data-en="MTI University, Cairo" data-ar="MTI University, القاهره">MTI University, Cairo</p>
+              <p data-en="Studied core computer science concepts including algorithms, data structures, and software development."
+                 data-ar="درست مفاهيم علوم الحاسوب الأساسية بما في ذلك الخوارزميات وهياكل البيانات وتطوير البرمجيات.">
+                Studied core computer science concepts including algorithms, data structures, and software development.
+              </p>
+            </div>
+          </div>
+
+          <!-- <div class="timeline-item reveal delay-1">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-date" data-en="2017 – 2020" data-ar="٢٠١٧ – ٢٠٢٠">2017 – 2020</span>
+              <h3 data-en="High School Diploma – Science Track" data-ar="شهادة الثانوية العامة – التخصص العلمي">High School Diploma – Science Track</h3>
+              <p class="timeline-org" data-en="[School Name], [City]" data-ar="[اسم المدرسة]، [المدينة]">[School Name], [City]</p>
+              <p data-en="Graduated top of class with a strong foundation in mathematics and sciences."
+                 data-ar="تخرجت في مقدمة الفصل بأساس قوي في الرياضيات والعلوم.">
+                Graduated top of class with a strong foundation in mathematics and sciences.
+              </p>
+            </div>
+          </div> -->
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         EXPERIENCE SECTION
+    ============================================================ -->
+    <section id="experience" aria-labelledby="experience-heading">
+      <div class="section-container">
+        <div class="section-label reveal" data-en="04 — Experience" data-ar="٠٤ — الخبرة">04 — Experience</div>
+        <h2 class="section-title reveal" id="experience-heading"
+            data-en="Work Experience"
+            data-ar="الخبرة العملية">Work Experience</h2>
+
+        <div class="timeline">
+
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-date" data-en="Nov 2025 – Present" data-ar="نوفمبر 2025 - الآن">Nov 2025 – Present</span>
+              <h3 data-en="Frontend Development Trainee – DEPI Program" data-ar="متدرب تطوير الواجهة الأمامية – برنامج DEPI">Frontend Development Trainee – DEPI Program</h3>
+              <p class="timeline-org" data-en="DEPI, Cairo" data-ar="DEPI, القاهره">DEPI, Cairo</p>
+              <p data-en="Currently participating in an intensive training program focused on modern frontend development, including React, TypeScript, and best coding practices."
+                 data-ar="أشارك حاليًا في برنامج تدريبي مكثف يركز على تطوير الواجهات الأمامية الحديثة، بما في ذلك React وTypeScript وأفضل ممارسات البرمجة.">
+                Currently participating in an intensive training program focused on modern frontend development, including React, TypeScript, and best coding practices.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal delay-1">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-date" data-en="Nov 2025 – Present" data-ar="نوفمبر 2025 - الآن">>Nov 2025 – Present</span>
+              <h3 data-en="Frontend Development" data-ar="تطوير الواجهة الأمامية">Frontend Development</h3>
+              <p class="timeline-org" data-en="Freelance" data-ar="مستقل">Freelance</p>
+              <p data-en="Worked on multiple frontend projects, converting UI/UX designs into responsive and interactive web interfaces using modern web technologies."
+                 data-ar="عملت على العديد من مشاريع الواجهة الأمامية، حيث قمت بتحويل تصميمات واجهة المستخدم/تجربة المستخدم إلى واجهات ويب تفاعلية ومتجاوبة باستخدام تقنيات الويب الحديثة.">
+                Worked on multiple frontend projects, converting UI/UX designs into responsive and interactive web interfaces using modern web technologies.
+              </p>
+            </div>
+          </div>
+
+          <!-- <div class="timeline-item reveal delay-2">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <span class="timeline-date" data-en="Summer 2021" data-ar="صيف ٢٠٢١">Summer 2021</span>
+              <h3 data-en="Web Development Intern" data-ar="متدرب تطوير ويب">Web Development Intern</h3>
+              <p class="timeline-org" data-en="[Company Name], [City]" data-ar="[اسم الشركة]، [المدينة]">[Company Name], [City]</p>
+              <p data-en="Assisted in building UI components and fixing bugs. Gained hands-on experience with Git workflows and Agile development methodologies."
+                 data-ar="ساعدت في بناء مكونات UI وإصلاح الأخطاء. اكتسبت خبرة عملية مع سير عمل Git ومنهجيات التطوير Agile.">
+                Assisted in building UI components and fixing bugs. Gained hands-on experience with Git workflows and Agile development methodologies.
+              </p>
+            </div>
+          </div> -->
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         SERVICES SECTION
+    ============================================================ -->
+    <section id="services" aria-labelledby="services-heading">
+      <div class="section-container">
+        <div class="section-label reveal" data-en="05 — Services" data-ar="٠٥ — الخدمات">05 — Services</div>
+        <h2 class="section-title reveal" id="services-heading"
+            data-en="What I Offer"
+            data-ar="ما أقدمه">What I Offer</h2>
+
+        <div class="services-grid">
+
+          <div class="service-card reveal">
+            <div class="service-icon"><i class="fas fa-code"></i></div>
+            <h3 data-en="Frontend Development" data-ar="تطوير الواجهة الأمامية">Frontend Development</h3>
+            <p data-en="Building fast, accessible, and pixel-perfect interfaces using modern HTML, CSS, JavaScript, and React."
+               data-ar="بناء واجهات سريعة وسهلة الوصول وبدقة بكسل باستخدام HTML وCSS وJavaScript وReact الحديثة.">
+              Building fast, accessible, and pixel-perfect interfaces using modern HTML, CSS, JavaScript, and React.
+            </p>
+          </div>
+
+          <div class="service-card reveal delay-1">
+            <div class="service-icon"><i class="fas fa-palette"></i></div>
+            <h3 data-en="Website Design" data-ar="تصميم المواقع">Website Design</h3>
+            <p data-en="Designing visually stunning, user-centered websites that communicate your brand identity effectively."
+               data-ar="تصميم مواقع ويب مذهلة بصرياً تتمحور حول المستخدم وتعكس هوية علامتك التجارية بفعالية.">
+              Designing visually stunning, user-centered websites that communicate your brand identity effectively.
+            </p>
+          </div>
+
+          <div class="service-card reveal delay-2">
+            <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+            <h3 data-en="Responsive Development" data-ar="التطوير المتجاوب">Responsive Development</h3>
+            <p data-en="Ensuring your site looks and works perfectly on all devices — from phones to 4K screens."
+               data-ar="ضمان أن موقعك يبدو ويعمل بشكل مثالي على جميع الأجهزة — من الهواتف إلى شاشات 4K.">
+              Ensuring your site looks and works perfectly on all devices — from phones to 4K screens.
+            </p>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-icon"><i class="fas fa-rocket"></i></div>
+            <h3 data-en="Landing Pages" data-ar="صفحات الهبوط">Landing Pages</h3>
+            <p data-en="Crafting high-converting landing pages optimized for performance, clarity, and user action."
+               data-ar="صياغة صفحات هبوط عالية التحويل محسّنة للأداء والوضوح وإجراء المستخدم.">
+              Crafting high-converting landing pages optimized for performance, clarity, and user action.
+            </p>
+          </div>
+
+          <div class="service-card reveal delay-1">
+            <div class="service-icon"><i class="fas fa-tachometer-alt"></i></div>
+            <h3 data-en="Performance Optimization" data-ar="تحسين الأداء">Performance Optimization</h3>
+            <p data-en="Auditing and improving web vitals — reducing load times, optimizing assets, and boosting Core Web Vitals scores."
+               data-ar="مراجعة وتحسين مؤشرات الأداء — تقليل أوقات التحميل وتحسين الأصول ورفع درجات Core Web Vitals.">
+              Auditing and improving web vitals — reducing load times, optimizing assets, and boosting Core Web Vitals scores.
+            </p>
+          </div>
+
+          <div class="service-card reveal delay-2">
+            <div class="service-icon"><i class="fas fa-universal-access"></i></div>
+            <h3 data-en="Accessibility (a11y)" data-ar="إمكانية الوصول">Accessibility (a11y)</h3>
+            <p data-en="Making sure your product is inclusive and WCAG-compliant so everyone can use it comfortably."
+               data-ar="التأكد من أن منتجك شامل ومتوافق مع WCAG حتى يتمكن الجميع من استخدامه بشكل مريح.">
+              Making sure your product is inclusive and WCAG-compliant so everyone can use it comfortably.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         PROJECTS SECTION
+    ============================================================ -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="section-container">
+        <div class="section-label reveal" data-en="06 — Projects" data-ar="٠٦ — المشاريع">06 — Projects</div>
+        <h2 class="section-title reveal" id="projects-heading"
+            data-en="Featured Projects"
+            data-ar="مشاريع مميزة">Featured Projects</h2>
+
+        <!-- Filter Tabs -->
+        <div class="project-filters reveal" role="tablist">
+          <button class="filter-btn active" data-filter="all" data-en="All" data-ar="الكل" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="web"    data-en="Web"    data-ar="ويب"    role="tab" aria-selected="false">Web</button>
+          <button class="filter-btn" data-filter="design" data-en="Design" data-ar="تصميم" role="tab" aria-selected="false">Design</button>
+          <button class="filter-btn" data-filter="app"    data-en="App"    data-ar="تطبيق" role="tab" aria-selected="false">App</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+
+          <!-- Project Card 1 -->
+          <article class="project-card reveal" data-category="web">
+            <div class="project-image">
+              <div class="project-img-placeholder"><i class="fas fa-globe"></i></div>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-sm" target="_blank" rel="noopener" data-en="View Live" data-ar="عرض مباشر">View Live</a>
+                <a href="#" class="btn btn-sm btn-outline" target="_blank" rel="noopener" data-en="GitHub" data-ar="GitHub">GitHub</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag" data-en="Web" data-ar="ويب">Web</span>
+              <h3 data-en="E-Commerce Website" data-ar="موقع التجارة الإلكترونية">E-Commerce Website</h3>
+              <p data-en="A modern and fully responsive e-commerce web application built with React and Tailwind CSS. The platform features product browsing, category filtering, interactive UI components, and optimized performance to deliver a smooth and engaging shopping experience across all devices."
+                 data-ar="تطبيق ويب حديث ومتجاوب بالكامل للتجارة الإلكترونية، تم بناؤه باستخدام React و Tailwind CSS. تتميز المنصة بتصفح المنتجات، وتصفية الفئات، ومكونات واجهة مستخدم تفاعلية، وأداء مُحسّن لتقديم تجربة تسوق سلسة وجذابة على جميع الأجهزة.">
+                A modern and fully responsive e-commerce web application built with React and Tailwind CSS. The platform features product browsing, category filtering, interactive UI components, and optimized performance to deliver a smooth and engaging shopping experience across all devices.
+              </p>
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="project-card reveal delay-1" data-category="design">
+            <div class="project-image">
+              <div class="project-img-placeholder"><i class="fas fa-paint-brush"></i></div>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-sm" target="_blank" rel="noopener" data-en="View Live" data-ar="عرض مباشر">View Live</a>
+                <a href="#" class="btn btn-sm btn-outline" target="_blank" rel="noopener" data-en="GitHub" data-ar="GitHub">GitHub</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag" data-en="Design" data-ar="تصميم">Design</span>
+              <h3 data-en="Portfolio Website" data-ar="Portfolio Website">Portfolio Website</h3>
+              <p data-en="A clean and modern developer portfolio designed and built using React and Tailwind CSS. The project focuses on responsive layouts, smooth UI interactions, and well-structured components to effectively showcase projects, skills, and professional experience."
+                 data-ar="محفظة أعمال مطورين أنيقة وعصرية، مصممة ومبنية باستخدام React و Tailwind CSS. يركز المشروع على تصميمات متجاوبة، وتفاعلات سلسة لواجهة المستخدم، ومكونات منظمة جيدًا لعرض المشاريع والمهارات والخبرات المهنية بفعالية.">
+                A clean and modern developer portfolio designed and built using React and Tailwind CSS. The project focuses on responsive layouts, smooth UI interactions, and well-structured components to effectively showcase projects, skills, and professional experience.
+              </p>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <!-- <article class="project-card reveal delay-2" data-category="app">
+            <div class="project-image">
+              <div class="project-img-placeholder"><i class="fas fa-mobile-alt"></i></div>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-sm" target="_blank" rel="noopener" data-en="View Live" data-ar="عرض مباشر">View Live</a>
+                <a href="#" class="btn btn-sm btn-outline" target="_blank" rel="noopener" data-en="GitHub" data-ar="GitHub">GitHub</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag" data-en="App" data-ar="تطبيق">App</span>
+              <h3 data-en="[Project Title Three]" data-ar="[عنوان المشروع الثالث]">[Project Title Three]</h3>
+              <p data-en="A brief description of this application. Technologies: React Native, Firebase, REST API."
+                 data-ar="وصف موجز لهذا التطبيق. التقنيات: React Native وFirebase وREST API.">
+                A brief description of this application. Technologies: React Native, Firebase, REST API.
+              </p>
+            </div>
+          </article> -->
+
+          <!-- Project Card 4 -->
+          <article class="project-card reveal" data-category="web">
+            <div class="project-image">
+              <div class="project-img-placeholder"><i class="fas fa-shopping-cart"></i></div>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-sm" target="_blank" rel="noopener" data-en="View Live" data-ar="عرض مباشر">View Live</a>
+                <a href="#" class="btn btn-sm btn-outline" target="_blank" rel="noopener" data-en="GitHub" data-ar="GitHub">GitHub</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-tag" data-en="Web" data-ar="ويب">Web</span>
+              <h3 data-en="Landing Page" data-ar="Landing Page">Landing Page</h3>
+              <p data-en="A high-performance landing page developed from a Figma design with strong attention to pixel-perfect implementation and responsive behavior. Built with modern frontend practices to ensure fast loading, accessibility, and an engaging user experience across all screen sizes."
+                 data-ar="صفحة هبوط عالية الأداء، مصممة باستخدام برنامج Figma، مع التركيز الشديد على دقة التفاصيل واستجابة الشاشة. تم بناؤها وفقًا لأحدث ممارسات تطوير الواجهات الأمامية لضمان سرعة التحميل وسهولة الوصول وتجربة مستخدم جذابة على جميع أحجام الشاشات.">
+                A high-performance landing page developed from a Figma design with strong attention to pixel-perfect implementation and responsive behavior. Built with modern frontend practices to ensure fast loading, accessibility, and an engaging user experience across all screen sizes.
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         ACHIEVEMENTS SECTION
+    ============================================================ -->
+    <section id="achievements" aria-labelledby="achievements-heading">
+      <div class="section-container">
+        <div class="section-label reveal" data-en="07 — Achievements" data-ar="٠٧ — الإنجازات">07 — Achievements</div>
+        <h2 class="section-title reveal" id="achievements-heading"
+            data-en="Milestones"
+            data-ar="الإنجازات">Milestones</h2>
+
+        <!-- Stats Bar -->
+        <div class="stats-bar reveal">
+          <div class="stat-item">
+            <span class="stat-number" data-count="20">0</span><span class="stat-plus">+</span>
+            <p data-en="Projects Delivered" data-ar="مشاريع مُسلَّمة">Projects Delivered</p>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="15">0</span><span class="stat-plus">+</span>
+            <p data-en="Happy Clients" data-ar="عملاء سعداء">Happy Clients</p>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="2.5">0</span><span class="stat-plus">+</span>
+            <p data-en="Years Experience" data-ar="سنوات خبرة">Years Experience</p>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-count="5">0</span><span class="stat-plus">+</span>
+            <p data-en="Certifications" data-ar="شهادات">Certifications</p>
+          </div>
+        </div>
+
+        <!-- Achievement Cards -->
+        <!-- <div class="achievements-grid">
+
+          <div class="achievement-card reveal">
+            <div class="achievement-icon"><i class="fas fa-trophy"></i></div>
+            <div>
+              <h3 data-en="[Award / Certification Name]" data-ar="[اسم الجائزة / الشهادة]">[Award / Certification Name]</h3>
+              <p data-en="[Issuing Organization] · [Year]" data-ar="[الجهة المانحة] · [السنة]">[Issuing Organization] · [Year]</p>
+            </div>
+          </div>
+
+          <div class="achievement-card reveal delay-1">
+            <div class="achievement-icon"><i class="fas fa-certificate"></i></div>
+            <div>
+              <h3 data-en="[Certification Name]" data-ar="[اسم الشهادة]">[Certification Name]</h3>
+              <p data-en="[Platform / Organization] · [Year]" data-ar="[المنصة / المنظمة] · [السنة]">[Platform / Organization] · [Year]</p>
+            </div>
+          </div>
+
+          <div class="achievement-card reveal delay-2">
+            <div class="achievement-icon"><i class="fas fa-star"></i></div>
+            <div>
+              <h3 data-en="[Milestone / Recognition]" data-ar="[الإنجاز / التقدير]">[Milestone / Recognition]</h3>
+              <p data-en="[Details] · [Year]" data-ar="[التفاصيل] · [السنة]">[Details] · [Year]</p>
+            </div>
+          </div>
+
+        </div> -->
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         TESTIMONIALS SECTION
+    ============================================================ -->
+    <section id="testimonials" aria-labelledby="testimonials-heading">
+      <div class="section-container">
+        <div class="section-label reveal" data-en="08 — Testimonials" data-ar="٠٨ — الشهادات">08 — Testimonials</div>
+        <h2 class="section-title reveal" id="testimonials-heading"
+            data-en="What Clients Say"
+            data-ar="ماذا يقول العملاء">What Clients Say</h2>
+
+        <!-- Testimonial Slider -->
+        <div class="testimonial-slider reveal" role="region" aria-label="Testimonials">
+          <div class="testimonial-track" id="testimonial-track">
+
+            <div class="testimonial-card" role="article">
+              <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+              <p data-en="Working with [Your Name] was a fantastic experience. They delivered a polished, fast, and beautiful website beyond our expectations. Highly recommended!"
+                 data-ar="العمل مع [اسمك] كان تجربة رائعة. قدموا موقعاً متقناً وسريعاً وجميلاً يفوق توقعاتنا. موصى به بشدة!">
+                Working with [Your Name] was a fantastic experience. They delivered a polished, fast, and beautiful website beyond our expectations. Highly recommended!
+              </p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+                <div>
+                  <strong data-en="[Client Name]" data-ar="[اسم العميل]">[Client Name]</strong>
+                  <span data-en="CEO, [Company]" data-ar="المدير التنفيذي، [الشركة]">CEO, [Company]</span>
+                </div>
+              </div>
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+
+            <div class="testimonial-card" role="article">
+              <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+              <p data-en="Exceptional attention to detail and clear communication throughout. Our React app was delivered on time with clean, maintainable code."
+                 data-ar="اهتمام استثنائي بالتفاصيل وتواصل واضح طوال الوقت. تم تسليم تطبيق React في الوقت المحدد بكود نظيف وقابل للصيانة.">
+                Exceptional attention to detail and clear communication throughout. Our React app was delivered on time with clean, maintainable code.
+              </p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+                <div>
+                  <strong data-en="[Client Name]" data-ar="[اسم العميل]">[Client Name]</strong>
+                  <span data-en="CTO, [Company]" data-ar="المدير التقني، [الشركة]">CTO, [Company]</span>
+                </div>
+              </div>
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+
+            <div class="testimonial-card" role="article">
+              <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+              <p data-en="[Your Name] redesigned our landing page and conversions jumped by 60%. Their understanding of both design and performance is impressive."
+                 data-ar="أعاد [اسمك] تصميم صفحة الهبوط لدينا وارتفعت معدلات التحويل بنسبة 60٪. فهمهم لكل من التصميم والأداء مثير للإعجاب.">
+                [Your Name] redesigned our landing page and conversions jumped by 60%. Their understanding of both design and performance is impressive.
+              </p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar"><i class="fas fa-user"></i></div>
+                <div>
+                  <strong data-en="[Client Name]" data-ar="[اسم العميل]">[Client Name]</strong>
+                  <span data-en="Founder, [Company]" data-ar="المؤسس، [الشركة]">Founder, [Company]</span>
+                </div>
+              </div>
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+            </div>
+
+          </div><!-- /.testimonial-track -->
+
+          <!-- Slider Controls -->
+          <div class="slider-controls">
+            <button class="slider-btn" id="prev-btn" aria-label="Previous testimonial"><i class="fas fa-chevron-left"></i></button>
+            <div class="slider-dots" id="slider-dots" role="list"></div>
+            <button class="slider-btn" id="next-btn" aria-label="Next testimonial"><i class="fas fa-chevron-right"></i></button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         CALL TO ACTION SECTION
+    ============================================================ -->
+    <section id="cta" aria-labelledby="cta-heading">
+      <div class="cta-blob" aria-hidden="true"></div>
+      <div class="section-container cta-inner reveal">
+        <p class="cta-eyebrow" data-en="Ready to Build Something?" data-ar="هل أنت مستعد لبناء شيء؟">Ready to Build Something?</p>
+        <h2 id="cta-heading" data-en="Let's Work Together" data-ar="لنعمل معاً">Let's Work Together</h2>
+        <p data-en="I'm currently open to freelance projects, full-time roles, and exciting collaborations. Let's create something remarkable."
+           data-ar="أنا منفتح حالياً على مشاريع مستقلة وأدوار بدوام كامل وتعاونات مثيرة. لنخلق شيئاً رائعاً.">
+          I'm currently open to freelance projects, full-time roles, and exciting collaborations. Let's create something remarkable.
+        </p>
+        <a href="#contact" class="btn btn-primary btn-lg" data-en="Start a Project" data-ar="ابدأ مشروعاً">Start a Project</a>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         CONTACT SECTION
+    ============================================================ -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="section-container">
+        <div class="section-label reveal" data-en="09 — Contact" data-ar="٠٩ — التواصل">09 — Contact</div>
+        <h2 class="section-title reveal" id="contact-heading"
+            data-en="Get In Touch"
+            data-ar="تواصل معي">Get In Touch</h2>
+
+        <div class="contact-grid">
+
+          <!-- Contact Info -->
+          <div class="contact-info reveal">
+            <p data-en="Have a project in mind? Let's discuss. Fill in the form and I'll get back to you within 24 hours."
+               data-ar="هل لديك مشروع في ذهنك؟ دعنا نناقش. املأ النموذج وسأعود إليك خلال 24 ساعة.">
+              Have a project in mind? Let's discuss. Fill in the form and I'll get back to you within 24 hours.
+            </p>
+            <ul class="contact-details">
+              <li>
+                <i class="fas fa-envelope"></i>
+                <div>
+                  <span data-en="Email" data-ar="البريد الإلكتروني">Email</span>
+                  <a href="abdallah9182736455@gmail.com">abdallah9182736455@gmail.com</a>
+                </div>
+              </li>
+              <li>
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                  <span data-en="Location" data-ar="الموقع">Location</span>
+                  <p data-en="Cairo, Egypt" data-ar="القاهره, مصر">Cairo, Egypt</p>
+                </div>
+              </li>
+              <!-- <li>
+                <i class="fas fa-clock"></i>
+                <div>
+                  <span data-en="Availability" data-ar="التوفر">Availability</span>
+                  <p data-en="Mon – Fri, 9am – 6pm" data-ar="الاثنين – الجمعة، ٩ص – ٦م">Mon – Fri, 9am – 6pm</p>
+                </div>
+              </li> -->
+            </ul>
+            <div class="contact-socials">
+              <a href="https://github.com/Abdallah145"   target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/abdallah-ahmed-dev/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="https://twitter.com"  target="_blank" rel="noopener" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+              <a href="abdallah918273655@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+          </div>
+
+          <!-- Contact Form (HTML only – no backend) -->
+          <div class="contact-form-wrapper reveal delay-1">
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name" data-en="Your Name" data-ar="اسمك">Your Name</label>
+                  <input type="text" id="name" name="name" placeholder="[Your Name]" required autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label for="email" data-en="Your Email" data-ar="بريدك الإلكتروني">Your Email</label>
+                  <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="subject" data-en="Subject" data-ar="الموضوع">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required />
+              </div>
+              <div class="form-group">
+                <label for="message" data-en="Message" data-ar="الرسالة">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full" data-en="Send Message" data-ar="إرسال الرسالة">
+                <i class="fas fa-paper-plane"></i> Send Message
+              </button>
+              <p class="form-note" data-en="* This form is for demonstration. Connect a backend or service like Formspree to enable sending."
+                                   data-ar="* هذا النموذج للعرض فقط. قم بتوصيل خلفية أو خدمة مثل Formspree لتفعيل الإرسال.">
+                * This form is for demonstration. Connect a backend or service like Formspree to enable sending.
+              </p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer id="footer">
+    <div class="footer-container">
+      <!-- Brand -->
+      <div class="footer-brand">
+        <a href="#hero" class="footer-logo" data-en="AA." data-ar="ا.">YN.</a>
+        <p data-en="Building digital experiences with craft and care."
+           data-ar="بناء تجارب رقمية بحرفية واهتمام.">
+          Building digital experiences with craft and care.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-links">
+        <h4 data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h4>
+        <ul>
+          <li><a href="#about"      data-en="About"      data-ar="عني">About</a></li>
+          <li><a href="#skills"     data-en="Skills"     data-ar="المهارات">Skills</a></li>
+          <li><a href="#projects"   data-en="Projects"   data-ar="المشاريع">Projects</a></li>
+          <li><a href="#services"   data-en="Services"   data-ar="الخدمات">Services</a></li>
+          <li><a href="#contact"    data-en="Contact"    data-ar="تواصل">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Social Links -->
+      <div class="footer-social">
+        <h4 data-en="Connect" data-ar="تواصل">Connect</h4>
+        <div class="footer-social-icons">
+          <a href="https://github.com/Abdallah145"   target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/abdallah-ahmed-dev/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://twitter.com"  target="_blank" rel="noopener" aria-label="Twitter/X"><i class="fab fa-x-twitter"></i></a>
+          <a href="abdallah918273655@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>
+        <span data-en="© 2025 Abdullah Ahmed. All rights reserved." data-ar="© ٢٠٢٥ عبدالله احمد. جميع الحقوق محفوظة.">
+          © 2025 Abdullah Ahmed. All rights reserved.
+        </span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
